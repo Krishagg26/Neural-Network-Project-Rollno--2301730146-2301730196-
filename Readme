@@ -1,0 +1,90 @@
+# 💳 Credit Card Fraud Detection System
+
+An advanced Machine Learning project focused on detecting fraudulent credit card transactions in highly imbalanced financial datasets.
+
+## 📌 Overview
+
+With the rapid growth of digital payments, fraud detection has become a critical challenge. This project builds a robust fraud detection system using Machine Learning techniques to identify suspicious transactions and minimize financial losses.
+
+## 🎯 Key Features
+
+* Handles **highly imbalanced dataset (~0.17% fraud cases)**
+* Implements multiple ML models:
+
+  * Logistic Regression
+  * Decision Tree
+  * Random Forest
+  * XGBoost
+* Uses **SMOTE, undersampling, and preprocessing techniques**
+* Evaluated using **ROC-AUC, Precision, Recall, F1-score**
+* Achieves high performance with **XGBoost (ROC-AUC ≈ 0.98)**
+
+## 📊 Dataset
+
+* Source: Kaggle Credit Card Fraud Detection Dataset
+* Transactions made by European cardholders
+* Features are anonymized using PCA (V1–V28)
+
+## 🛠️ Tech Stack
+
+* **Language:** Python
+* **Libraries:** Pandas, NumPy, Scikit-learn, XGBoost
+* **Visualization:** Matplotlib, Seaborn
+
+## ⚙️ Workflow
+
+1. Data Collection (Kaggle Dataset)
+2. Data Preprocessing
+
+   * Handling imbalance (SMOTE, undersampling)
+   * Feature scaling
+3. Exploratory Data Analysis (EDA)
+4. Model Training & Evaluation
+5. Model Comparison & Selection (XGBoost)
+
+
+## 📈 Results
+
+* XGBoost outperformed other models
+* ROC-AUC Score: **~0.98**
+* High Recall ensures better fraud detection
+* Effective handling of imbalanced data
+
+
+## 🔮 Future Improvements
+
+* Real-time fraud detection system
+* Deployment using Flask / FastAPI
+* Integration with banking systems
+* Use of deep learning (Autoencoders)
+
+
+## 📂 Project Structure
+
+```
+📁 Credit-Card-Fraud-Detection
+│── data/
+│── notebooks/
+│── src/
+│── README.md
+│── requirements.txt
+```
+
+## 📚 References
+
+* Kaggle Dataset
+* Scikit-learn Documentation
+* XGBoost Documentation
+* Research papers on fraud detection & imbalanced data
+
+## 👨‍💻 Team Members
+
+* Krish Agarwal (2301730146)
+* U. Nijaagna (2301730196)
+
+
+## ⭐ Final Note
+
+This project demonstrates how machine learning can be effectively used to detect fraud in financial systems and can be extended to real-world applications.
+
+⭐ If you found this project useful, consider giving it a star!
